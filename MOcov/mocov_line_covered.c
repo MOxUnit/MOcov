@@ -339,6 +339,7 @@ void free_state() {
         free(state->files);
     }
     free(state);
+    state = NULL;
 }
 
 void init_state() {
